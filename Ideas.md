@@ -9,10 +9,12 @@ Erik -
     3. A light that adjusts brightness to the time of day and amount of ambient light
     4. A line following robot. Seems like it's a good skill
     5. A safe that uses a keypad or something better like opens when you do a special motion or something. (Use Kinect)
+
  Dai: 
     1/ system control head+cooling at home base on temperture outside 
     2/ system control sprinkler system base on temperature 
-    3/ finger print system 
+    3/ finger print system
+ 
  Dawit:
     1. Crepe Maker
     2. Motor Controlled Painter (Art)
