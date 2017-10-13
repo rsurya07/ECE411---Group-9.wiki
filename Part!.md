@@ -7,3 +7,5 @@ https://www.amazon.com/4-pack-Atmega328p-pu-Socket-Arduino-Bootloader/dp/B01263I
 temperture sensor resouse: 
 I dont know what sensor will fix for your project This is some idea about it 
 https://www.ametherm.com/blog/thermistors/temperature-sensor-types
+
+I dont know about LCD screen will use. 
