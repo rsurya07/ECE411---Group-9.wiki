@@ -1,11 +1,7 @@
-Communication!!
+Communication: EMAIL
 
-Documentation!
+Documentation: Add signature to code changes.  Figure out how to use GitHub more effectively to share changes with group (or a particular group member/ or email group informing everyone of the change).
 
-Following requirements!
+Meeting schedule: Dawit is going to send an excel spreadsheet for availability
 
-How should we divide/manage work?
-
-Meeting schedule. 
-
-NOTE: At least one of us should go to the CAD Eagle.  Also we need to pick Code(arduino?)
+GitHub: Everyone should review how to use the tool effectively.
