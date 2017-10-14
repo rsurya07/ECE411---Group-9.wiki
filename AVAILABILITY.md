@@ -1,0 +1,1 @@
+[VIEW/ UPDATE AVAILABILITY](https://docs.google.com/a/pdx.edu/spreadsheets/d/1guRKFQ191HLQlwPokK-mZ5aCZX6KiAuRXrj8g92MzNQ/edit?usp=sharing)
