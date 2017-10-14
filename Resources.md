@@ -6,4 +6,8 @@ great scott - check him out on youtube:
 
 [Temperature Reading and Interface](https://www.youtube.com/watch?v=1U4fep_qAeo)
 
+Homofaciens channel:
+
+[Pulse Width Modulation](https://www.youtube.com/watch?v=hapo4XrD5ms)
+
 Heater interfacing tutorial:[Heater Interfacing](https://www.youtube.com/watch?v=ND8uJWlOgIQ)
