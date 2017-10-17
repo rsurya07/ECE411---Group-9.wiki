@@ -11,3 +11,5 @@ Homofaciens channel:
 [Pulse Width Modulation](https://www.youtube.com/watch?v=hapo4XrD5ms)
 
 Heater interfacing tutorial:[Heater Interfacing](https://www.youtube.com/watch?v=ND8uJWlOgIQ)
+
+https://github.com/mattybabaallos/ECE478Project1/wiki/Git
