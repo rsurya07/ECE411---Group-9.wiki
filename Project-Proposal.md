@@ -4,6 +4,7 @@ VERSION: 1.0
 DATE: Oct 18, 2017
 
 Summary
+
 In every home and apartment there is a system in place for regulating temperature.  Unfortunately, these systems have many inefficiencies and nuisances. The largest problems are with energy use and with comfort. Our project seeks to solve these problems by creating a smarter device. Our controls will change/maintain room temperature depending on outdoor and indoor temperatures. One temperature sensor will record the outdoor temperature, while another temperature sensor, placed in the room, will record indoor temperature. The microcontroller will then turn on the fan or heater depending on the input data to change temperature accordingly (include maintaining a constant temperature).
 
 Marketing Requirements
