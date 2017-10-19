@@ -13,3 +13,8 @@ Homofaciens channel:
 Heater interfacing tutorial:[Heater Interfacing](https://www.youtube.com/watch?v=ND8uJWlOgIQ)
 
 https://github.com/mattybabaallos/ECE478Project1/wiki/Git
+
+
+![Example model](https://aprilairelive.azureedge.net/media/images/default-source/products/aprilaire-model-8570-thermostat.jpg?sfvrsn=2)
+
+![Wiring](http://www.replicasuper.com/wp-content/uploads/2016/03/AprilaireIntelligentThermostatWiring-Wire-diagrams-easy-simple-detail-electric-thermostat-wiring-diagram.gif)
