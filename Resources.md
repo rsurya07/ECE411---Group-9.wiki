@@ -14,6 +14,7 @@ Heater interfacing tutorial:[Heater Interfacing](https://www.youtube.com/watch?v
 
 https://github.com/mattybabaallos/ECE478Project1/wiki/Git
 
+Example model and wiring
 
 ![Example model](https://aprilairelive.azureedge.net/media/images/default-source/products/aprilaire-model-8570-thermostat.jpg?sfvrsn=2)
 
