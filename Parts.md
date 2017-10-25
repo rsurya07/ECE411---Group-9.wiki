@@ -12,6 +12,8 @@ I dont know about LCD screen will use.
 
 Temperature Sensors - 
      SPI compatible for outside - http://www.ti.com/lit/ds/symlink/lm74.pdf - 12 bits - range from -55 C to 150 C
+     I2C compatible for outside - http://www.ti.com/lit/ds/symlink/tmp102.pdf
+
      
 Inside - http://www.ti.com/lit/ds/symlink/lm35.pdf - range from -55 C to 150 C
 
