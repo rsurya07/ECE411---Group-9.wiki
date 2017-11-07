@@ -8,3 +8,12 @@ trying to interface with led using c program and GPIO pin and take input then se
 
 Issue:
 i never used Eaglecad before so hard to find the part there.
+
+11/7/2017 
+
+Last week: 
+Interface with the LCD and display some simply data in it 
+Next week: 
+Take data from sensor and display it to LCD 
+Issues: 
+Need to change the output/input pin in my code. 
