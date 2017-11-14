@@ -1,3 +1,5 @@
+http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-42735-8-bit-AVR-Microcontroller-ATmega328-328P_Datasheet.pdf
+
 Add links to videos etc on this wiki:
 
 great scott - check him out on youtube:
