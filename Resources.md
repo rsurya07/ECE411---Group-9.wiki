@@ -2,6 +2,8 @@ http://ww1.microchip.com/downloads/en/DeviceDoc/Atmel-42735-8-bit-AVR-Microcontr
 
 Add links to videos etc on this wiki:
 
+HumanHardDrive:
+https://www.youtube.com/watch?v=ZhIRRyhfhLM&list=PLA6BB228B08B03EDD&index=7
 great scott - check him out on youtube:
 
 [Barebone Arduino](https://www.youtube.com/watch?v=J3DYgzRvLT8)
