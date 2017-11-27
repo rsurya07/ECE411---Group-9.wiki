@@ -18,6 +18,15 @@ Take data from sensor and display it to LCD
 Issues: 
 Need to change the output/input pin in my code. 
 
+
+11/13/2017
+last week:
+ interface with temperture sensor and display to the lcd
+nextweek:
+will put the sensor program and lcd program program together and fix some bug
+issue:
+the tempersure sensor read the wrong value!
+
 11/26/2017
 Last week:
 fix the bug in the ADC code and display the temperature value into LED
