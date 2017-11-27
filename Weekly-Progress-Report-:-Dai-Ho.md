@@ -17,3 +17,11 @@ Next week:
 Take data from sensor and display it to LCD 
 Issues: 
 Need to change the output/input pin in my code. 
+
+11/26/2017
+Last week:
+fix the bug in the ADC code and display the temperature value into LED
+nextweek:
+Create the test plan for ADC, sensor and test it
+issue:
+the temperature sensor cant get the correct  value base on room thermostat.it always get the value +-3 degree F 
