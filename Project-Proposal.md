@@ -1,7 +1,7 @@
 TITLE: Automatic Temperature Control System Requirements 
 TEAM 9: Dai Ho, Dawit Amare, Erik Fox, Surya Ravikumar
-VERSION: 1.0
-DATE: Oct 18, 2017
+VERSION: 1.1
+DATE: November 30, 2017
 
 Summary
 
@@ -66,7 +66,7 @@ Marketing Requirements: 6
 
 Health and Safety
 
--The controller will maintain a safe, non-combustible, temperature when the environmental temperature is between minus 40 degrees and 105 degrees.  
+-The controller will maintain a safe, non-combustible, temperature when the environmental temperature is between 50 degrees and 90 degrees.  
 Marketing Requirements: 7
 
 
