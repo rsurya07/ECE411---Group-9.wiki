@@ -12,3 +12,8 @@ Issues:None.
 Last Week:Prototype Fan and Heating output circuit; Create System Design.
 This Week:Finish Schematic; Finish Programming.
 Issues:Had issues with transistors. Needed to use ones with lower threshold.
+
+11/26 - 12/2:
+Last Week: Created Test plan. Started soldering parts to PCB.
+Next Week: Finish soldering, and Test and Debug PCB. Prepare Documentation and Presentation.
+Issues: Having some issues  having the Chip communicate with LCD.
